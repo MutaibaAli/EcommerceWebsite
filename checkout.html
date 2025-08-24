@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcomX — Checkout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="checkout">
+<header class="navbar">
+  <div class="wrap container">
+    <a class="brand" href="index.html"><span class="logo"></span><span>EcomX</span></a>
+    <button class="hamburger" aria-label="Toggle Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="cart.html">Cart <span class="badge" data-cart-count>0</span></a>
+      <a class="btn secondary" href="checkout.html">Checkout</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1 class="section-title">Checkout</h1>
+  <form id="checkout-form" class="checkout-grid">
+    <!-- Shipping Details -->
+    <div class="card">
+      <div class="pad">
+        <h3>Shipping Details</h3>
+        
+        <label class="small">Full Name
+          <input type="text" name="fullname" required>
+        </label>
+        
+        <label class="small">Email
+          <input type="email" name="email" required>
+        </label>
+        
+        <label class="small">Phone
+          <input type="tel" name="phone" required>
+        </label>
+        
+        <label class="small">Address
+          <textarea name="address" rows="3" required></textarea>
+        </label>
+
+        <h3 style="margin-top:12px">Payment Method</h3>
+        <label class="small">
+          <input type="radio" name="pm" value="card" required>
+          Credit/Debit Card (dummy)
+        </label>
+        <label class="small">
+          <input type="radio" name="pm" value="cod" required>
+          Cash on Delivery
+        </label>
+
+        <div class="row" style="margin-top:10px">
+          <small>By placing order you agree to our terms.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="card">
+      <div class="pad">
+        <h3>Order Summary</h3>
+
+        <div id="order-items">
+          <!-- Example Item -->
+          <!-- <div class="row small">
+            <span>Product Name × 1</span>
+            <strong>$20.00</strong>
+          </div> -->
+        </div>
+
+        <div class="row" style="margin-top:12px; font-weight:700;">
+          <span>Total</span>
+          <strong id="pay-total">$0.00</strong>
+        </div>
+
+        <button class="btn" type="submit" style="margin-top:16px; width:100%;">
+          Place Order
+        </button>
+      </div>
+    </div>
+  </form>
+</main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <strong>EcomX</strong>
+          <small>Elevate Every Choice.</small>
+        </div>
+        <div>
+          <strong>Quick Links</strong><br/>
+          <a href="shop.html">Shop</a> • <a href="cart.html">Cart</a> • <a href="checkout.html">Checkout</a>
+        </div>
+        <div>
+          <strong>Contact</strong><br/>
+          <a href="mailto:hello@example.com">hello@example.com</a><br/>
+          <small>123 Demo Street, Web City</small>
+        </div>
+      </div>
+      <small>© 2025 EcomX. made with ❤️. All rights reserved. 
+
+      </small>
+    </div>
+  </footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
